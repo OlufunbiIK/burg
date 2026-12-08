@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     images: ["/img/couple-trad.jpg"],
   },
 };
+
+//layout
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#3d0b17" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
